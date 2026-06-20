@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@400;600;700;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Lato:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --font-heading: "Merriweather", serif;
+  --font-body: "Source Sans Pro", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+.font-syne {
+  font-family: var(--font-heading);
+}
+
+.font-poppins {
+  font-family: var(--font-body);
+}
+
+.font-nunito {
+  font-family: var(--font-body);
+}
+
+.font-oswald {
+  font-family: var(--font-heading);
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - 1.5rem));
+  }
+}
+
+.animate-scroll {
+  animation: scroll 20s linear infinite;
+  display: flex;
+  gap: 1.5rem;
+  will-change: transform;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+.logo-container {
+  display: flex;
+  gap: 1.5rem;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  @keyframes scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(calc(-100% - 3rem));
+    }
+  }
+
+  .animate-scroll {
+    animation: scroll 30s linear infinite;
+    gap: 3rem;
+  }
+
+  .logo-container {
+    gap: 3rem;
+  }
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.overflow-y-auto::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.overflow-y-auto {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
